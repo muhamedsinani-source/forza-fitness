@@ -17,4 +17,17 @@ navLinks.forEach(function (link) {
   });
 });
 
+const faqButtons = document.querySelectorAll(".faq-question");
+
+faqButtons.forEach(function (button) {
+  button.addEventListener("click", function () {
+    const answerId = button.getAttribute("aria-controls");
+    const answer = document.getElementById(answerId);
+    const answerIsOpen = button.getAttribute("aria-expanded") === "true";
+
+    button.setAttribute("aria-expanded", !answerIsOpen);
+    answer.hidden = answerIsOpen;
+  });
+});
+
 document.querySelector("#year").textContent = new Date().getFullYear();
