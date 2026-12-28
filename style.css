@@ -148,7 +148,7 @@ a {
     margin-top: 30px;
 }
 
-.section h2, .about h2 {
+.section h1, .section h2, .about h2 {
     margin-top: 20px;
     font-size: 46px;
     line-height: 1.1;
@@ -189,7 +189,7 @@ a {
     color: #080d19;
 }
 
-.card h3, .plan h3 {
+.card h2, .card h3, .plan h2, .plan h3 {
     margin-top: 45px;
     font-size: 24px;
 }
@@ -219,7 +219,7 @@ a {
     color: #5d6572;
 }
 
-.plan h3 {
+.plan h2, .plan h3 {
     margin-top: 30px;
 }
 
@@ -347,7 +347,7 @@ a {
         padding: 60px 6%;
     }
 
-    .section h2, .about h2 {
+    .section h1, .section h2, .about h2 {
         font-size: 36px;
     }
 
