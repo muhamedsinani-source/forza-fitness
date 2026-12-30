@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Prepare an enquiry for FORZA FITNESS about membership, training, or facilities.">
+        <meta name="theme-color" content="#080d19">
+        <title>
+            Contact | FORZA FITNESS
+        </title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+        <link rel="stylesheet" href="./style.css">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer>
+        </script>
+        <script src="./script.js" defer>
+        </script>
+    </head>
+    <body id="forza-fitness" class="ms-site">
+        <a class="ms-skip-link" href="#ms-main">
+            Skip to main content
+        </a>
+        <header class="ms-header">
+            <nav class="navbar navbar-expand-xxl ms-navbar" aria-label="Main navigation">
+                <div class="container">
+                    <a class="navbar-brand ms-brand" href="./index.html">
+                        FORZA
+                        <span>
+                            FITNESS
+                        </span>
+                    </a>
+                    <button class="navbar-toggler ms-menu-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#ms-main-navigation" aria-controls="ms-main-navigation" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon">
+                        </span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="ms-main-navigation">
+                        <ul class="navbar-nav ms-nav-list ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link ms-nav-link" href="./index.html">
+                                    Home
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link ms-nav-link" href="./about.html">
+                                    About
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link ms-nav-link" href="./facilities.html">
+                                    Facilities
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link ms-nav-link" href="./training.html">
+                                    Training
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link ms-nav-link" href="./sessions.html">
+                                    Sessions
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link ms-nav-link" href="./timetable.html">
+                                    Timetable
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link ms-nav-link" href="./membership.html">
+                                    Membership
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link ms-nav-link" href="./trainers.html">
+                                    Trainers
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link ms-nav-link" href="./gallery.html">
+                                    Gallery
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link ms-nav-link" href="./faq.html">
+                                    FAQs
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link ms-nav-link" href="./contact.html" aria-current="page">
+                                    Contact
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main class="ms-page-main" id="ms-main" tabindex="-1">
+            <section class="ms-page-hero">
+                <div class="container">
+                    <p class="ms-eyebrow">
+                        CONTACT
+                    </p>
+                    <h1 class="ms-page-title">
+                        Start with
+                        <span>
+                            a question.
+                        </span>
+                    </h1>
+                    <p class="ms-page-intro">
+                        Use this form to prepare an enquiry about membership, sessions, coaching, or facilities.
+                    </p>
+                </div>
+            </section>
+            <section class="ms-section pt-0">
+                <div class="container">
+                    <div class="row g-5">
+                        <div class="col-lg-7">
+                            <form class="ms-enquiry-form" novalidate>
+                                <div class="mb-3">
+                                    <label class="form-label ms-form-label" for="enquiry-name">
+                                        Your name
+                                    </label>
+                                    <input class="form-control ms-form-control" id="enquiry-name" name="name" type="text" autocomplete="name" required>
+                                    <div class="invalid-feedback">
+                                        Enter your name.
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label ms-form-label" for="enquiry-email">
+                                        Email for a reply
+                                    </label>
+                                    <input class="form-control ms-form-control" id="enquiry-email" name="email" type="email" autocomplete="email" required>
+                                    <div class="invalid-feedback">
+                                        Enter a valid email address.
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label ms-form-label" for="enquiry-topic">
+                                        What is your question about?
+                                    </label>
+                                    <select class="form-select ms-form-control" id="enquiry-topic" name="topic" required>
+                                        <option value="" selected disabled>
+                                            Select a topic
+                                        </option>
+                                        <option value="Membership">
+                                            Membership
+                                        </option>
+                                        <option value="Training or sessions">
+                                            Training or sessions
+                                        </option>
+                                        <option value="Facilities">
+                                            Facilities
+                                        </option>
+                                        <option value="Other">
+                                            Other
+                                        </option>
+                                    </select>
+                                    <div class="invalid-feedback">
+                                        Select a topic.
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label ms-form-label" for="enquiry-message">
+                                        Your message
+                                    </label>
+                                    <textarea class="form-control ms-form-control" id="enquiry-message" name="message" rows="5" required>
+                                    </textarea>
+                                    <div class="invalid-feedback">
+                                        Enter a short message.
+                                    </div>
+                                </div>
+                                <p class="ms-form-note">
+                                    This static website does not send or store your message. It prepares the text in your browser so you can copy it and use the gym’s published contact method.
+                                </p>
+                                <noscript>
+                                    <p class="ms-form-note">
+                                        Enable JavaScript to validate and prepare your enquiry. This form does not transmit information.
+                                    </p>
+                                </noscript>
+                                <button class="btn ms-button px-4 py-3 mt-3" id="ms-prepare-enquiry" type="button">
+                                    Prepare enquiry
+                                </button>
+                                <p class="ms-form-feedback mt-3" id="ms-form-status" role="status" aria-live="polite" hidden>
+                                </p>
+                                <div id="ms-prepared-box" class="mt-4" hidden>
+                                    <label class="form-label ms-form-label" for="ms-prepared-message">
+                                        Your prepared enquiry
+                                    </label>
+                                    <textarea class="form-control ms-form-control ms-prepared-message" id="ms-prepared-message" rows="7" readonly>
+                                    </textarea>
+                                    <button class="btn ms-button-outline px-4 py-3 mt-3" id="ms-copy-enquiry" type="button">
+                                        Copy enquiry
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="ms-cta-band">
+                                <p class="ms-eyebrow">
+                                    WHAT TO INCLUDE
+                                </p>
+                                <h2>
+                                    Make your question clear.
+                                </h2>
+                                <p>
+                                    Mention the details you need, such as current membership terms, session times, booking, or equipment access.
+                                </p>
+                                <a class="ms-text-link" href="./faq.html">
+                                    Read common questions
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="ms-footer pt-5">
+            <div class="container">
+                <div class="row g-4 pb-4">
+                    <div class="col-lg-4">
+                        <a class="navbar-brand ms-brand" href="./index.html">
+                            FORZA
+                            <span>
+                                FITNESS
+                            </span>
+                        </a>
+                        <p class="ms-footer-tagline mt-3">
+                            Strength, with intention.
+                        </p>
+                    </div>
+                    <div class="col-lg-8">
+                        <p class="ms-footer-heading">
+                            EXPLORE FORZA
+                        </p>
+                        <ul class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-2 list-unstyled ms-footer-links">
+                            <li class="col">
+                                <a href="./index.html">
+                                    Home
+                                </a>
+                            </li>
+                            <li class="col">
+                                <a href="./about.html">
+                                    About
+                                </a>
+                            </li>
+                            <li class="col">
+                                <a href="./facilities.html">
+                                    Facilities
+                                </a>
+                            </li>
+                            <li class="col">
+                                <a href="./training.html">
+                                    Training
+                                </a>
+                            </li>
+                            <li class="col">
+                                <a href="./sessions.html">
+                                    Sessions
+                                </a>
+                            </li>
+                            <li class="col">
+                                <a href="./timetable.html">
+                                    Timetable
+                                </a>
+                            </li>
+                            <li class="col">
+                                <a href="./membership.html">
+                                    Membership
+                                </a>
+                            </li>
+                            <li class="col">
+                                <a href="./trainers.html">
+                                    Trainers
+                                </a>
+                            </li>
+                            <li class="col">
+                                <a href="./gallery.html">
+                                    Gallery
+                                </a>
+                            </li>
+                            <li class="col">
+                                <a href="./faq.html">
+                                    FAQs
+                                </a>
+                            </li>
+                            <li class="col">
+                                <a href="./contact.html">
+                                    Contact
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="ms-footer-bottom py-3">
+                    <p class="mb-0">
+                        ©
+                        <span class="ms-year">
+                        </span>
+                        FORZA FITNESS
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
