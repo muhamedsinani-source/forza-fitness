@@ -3,14 +3,14 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Explore FORZA FITNESS training, facilities, memberships, and current gym information.">
+        <meta name="description" content="Explore FORZA FITNESS, compare training styles and plan your first visit.">
         <meta name="theme-color" content="#080d19">
         <title>
-            FORZA FITNESS | Home
+            Home | FORZA FITNESS
         </title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
         <link rel="icon" type="image/svg+xml" href="./favicon.svg">
         <link rel="stylesheet" href="./style.css">
@@ -23,9 +23,8 @@
         <a class="ms-skip-link" href="#ms-main">
             Skip to main content
         </a>
-
         <header class="ms-header">
-            <nav class="navbar navbar-expand-xxl ms-navbar" aria-label="Main navigation">
+            <nav class="navbar navbar-expand-xl ms-navbar" aria-label="Main navigation">
                 <div class="container">
                     <a class="navbar-brand ms-brand" href="./index.html">
                         FORZA
@@ -39,59 +38,66 @@
                     </button>
                     <div class="collapse navbar-collapse" id="ms-main-navigation">
                         <ul class="navbar-nav ms-nav-list ms-auto">
-                            <li class="nav-item">
+                            <li>
                                 <a class="nav-link ms-nav-link" href="./index.html" aria-current="page">
                                     Home
                                 </a>
                             </li>
-                            <li class="nav-item">
+                            <li>
                                 <a class="nav-link ms-nav-link" href="./about.html">
                                     About
                                 </a>
                             </li>
-                            <li class="nav-item">
+                            <li>
                                 <a class="nav-link ms-nav-link" href="./facilities.html">
                                     Facilities
                                 </a>
                             </li>
-                            <li class="nav-item">
+                            <li>
                                 <a class="nav-link ms-nav-link" href="./training.html">
                                     Training
                                 </a>
                             </li>
-                            <li class="nav-item">
+                            <li>
                                 <a class="nav-link ms-nav-link" href="./sessions.html">
                                     Sessions
                                 </a>
                             </li>
-                            <li class="nav-item">
+                            <li>
                                 <a class="nav-link ms-nav-link" href="./timetable.html">
                                     Timetable
                                 </a>
                             </li>
-                            <li class="nav-item">
-                                <a class="nav-link ms-nav-link" href="./membership.html">
+                            <li class="nav-item dropdown">
+                                <button class="nav-link dropdown-toggle ms-more" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    More
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-dark">
+                                    <li>
+                                        <a class="dropdown-item" href="./trainers.html">
+                                            Trainers
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="./gallery.html">
+                                            Gallery
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="./faq.html">
+                                            FAQs
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="./contact.html">
+                                            Contact
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a class="btn ms-button" href="./membership.html">
                                     Membership
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link ms-nav-link" href="./trainers.html">
-                                    Trainers
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link ms-nav-link" href="./gallery.html">
-                                    Gallery
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link ms-nav-link" href="./faq.html">
-                                    FAQs
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link ms-nav-link" href="./contact.html">
-                                    Contact
                                 </a>
                             </li>
                         </ul>
@@ -99,121 +105,153 @@
                 </div>
             </nav>
         </header>
-
-        <main class="ms-page-main" id="ms-main" tabindex="-1">
-            <section class="ms-home-hero">
-                <img class="ms-home-image" src="https://images.unsplash.com/photo-1579758629938-03607ccdbaba?auto=format&fit=crop&w=2200&q=90" alt="Adult man wearing a long-sleeved training top and gym pants in a gym">
-                <div class="ms-home-shade" aria-hidden="true">
-                </div>
-                <div class="container ms-home-content">
-                    <div class="row">
-                        <div class="col-lg-8">
-                            <p class="ms-eyebrow">
-                                FORZA FITNESS / TRAIN WITH INTENTION
-                            </p>
-                            <h1 class="ms-home-title">
-                                Build strength.
-                                <span>
-                                    Find your pace.
-                                </span>
-                            </h1>
-                            <p class="ms-lead">
-                                A place to focus on movement, strength, and the next step in your training.
-                            </p>
-                            <div class="d-flex flex-wrap gap-3 mt-4">
-                                <a class="btn ms-button px-4 py-3" href="./sessions.html">
-                                    Explore sessions
-                                </a>
-                                <a class="btn ms-button-outline px-4 py-3" href="./membership.html">
-                                    Membership options
-                                </a>
-                            </div>
-                        </div>
+        <main class="ms-index" id="ms-main" tabindex="-1">
+            <section class="carousel slide carousel-fade ms-hero" id="ms-photos" aria-label="Strength training photos">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="./images/rest.webp" alt="A lifter taking a break on a bench between sets">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./images/grip.webp" alt="A hand taking a grip on a barbell beside a training shoe">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./images/lift.webp" alt="A lifter picking up dumbbells beside a rack">
                     </div>
                 </div>
-            </section>
-
-            <section class="ms-section ms-section-light">
-                <div class="container">
-                    <div class="row align-items-end g-4">
-                        <div class="col-lg-7">
-                            <p class="ms-eyebrow">
-                                ABOUT FORZA
-                            </p>
-                            <h2 class="ms-section-title">
-                                Training that leaves room to grow.
-                            </h2>
-                        </div>
-                        <div class="col-lg-5">
-                            <p class="ms-copy">
-                                At FORZA, we believe in starting with one goal you can practise each week. That might mean learning a lift, building endurance or simply feeling at home on the gym floor.
-                            </p>
-                            <a class="ms-text-link" href="./about.html">
-                                Read about FORZA
+                <div class="container ms-cover">
+                    <div>
+                        <p class="ms-label">
+                            Independent strength training
+                        </p>
+                        <h1>
+                            Build strength.
+                            <span>
+                                At your pace.
+                            </span>
+                        </h1>
+                        <p class="ms-intro">
+                            New to the weights room or back after a break? Find a way to train that fits your week.
+                        </p>
+                        <div class="ms-actions">
+                            <a class="btn ms-button" href="./training.html">
+                                Explore training
+                            </a>
+                            <a class="ms-link" href="./membership.html">
+                                Membership
                             </a>
                         </div>
                     </div>
-                    <nav class="ms-explore" aria-label="Explore FORZA">
-                        <h2 class="ms-eyebrow mb-3">
-                            Explore FORZA
-                        </h2>
-                        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3">
-                            <div class="col">
-                                <a href="./facilities.html">
-                                    Facilities
-                                </a>
-                            </div>
-                            <div class="col">
-                                <a href="./gallery.html">
-                                    Photo gallery
-                                </a>
-                            </div>
-                            <div class="col">
-                                <a href="./training.html">
-                                    Training styles
-                                </a>
-                            </div>
-                            <div class="col">
-                                <a href="./trainers.html">
-                                    Trainers
-                                </a>
-                            </div>
-                            <div class="col">
-                                <a href="./sessions.html">
-                                    Session formats
-                                </a>
-                            </div>
-                            <div class="col">
-                                <a href="./timetable.html">
-                                    Timetable
-                                </a>
-                            </div>
-                            <div class="col">
-                                <a href="./membership.html">
-                                    Membership
-                                </a>
-                            </div>
-                            <div class="col">
-                                <a href="./contact.html">
-                                    Contact
-                                </a>
-                            </div>
-                        </div>
-                    </nav>
+                    <div class="ms-controls">
+                        <span aria-live="polite" class="ms-count">
+                            01 / 03
+                        </span>
+                        <button type="button" data-bs-target="#ms-photos" data-bs-slide="prev" aria-label="Previous photo">
+                            ←
+                        </button>
+                        <button type="button" data-bs-target="#ms-photos" data-bs-slide="next" aria-label="Next photo">
+                            →
+                        </button>
+                    </div>
                 </div>
             </section>
-
-            <section class="ms-section ms-preview">
+            <section class="ms-section ">
                 <div class="container">
-                    <div class="row g-4">
+                    <div class="row g-5 align-items-center">
                         <div class="col-lg-5">
-                            <p class="ms-eyebrow">
+                            <p class="ms-label">
+                                About FORZA
+                            </p>
+                            <h2>
+                                What brings you to the bar?
+                            </h2>
+                            <p>
+                                Maybe you want to carry the shopping upstairs in one go. Maybe you’ve been chasing the same squat for six months. Both are good reasons to lift.
+                            </p>
+                            <p>
+                                At FORZA, we care about the work you can come back to next week. Start with a lift you enjoy and keep a record of what you did.
+                            </p>
+                            <a class="ms-link" href="./about.html">
+                                Read about FORZA
+                            </a>
+                        </div>
+                        <div class="col-lg-7">
+                            <a class="ms-photo" href="./gallery.html">
+                                <img src="./images/windows.webp" alt="Daylight falling across treadmills and a bench by tall gym windows">
+                                <span>
+                                    View photo gallery
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="ms-section ms-paper">
+                <div class="container">
+                    <div class="row g-5 ">
+                        <div class="col-lg-5">
+                            <p class="ms-label">
+                                On the gym floor
+                            </p>
+                            <h2>
+                                Plan your workout.
+                            </h2>
+                        </div>
+                        <div class="col-lg-7">
+                            <a class="ms-route" href="./facilities.html">
+                                <strong>
+                                    Facilities
+                                </strong>
+                                <span>
+                                    Benches, racks and machines
+                                </span>
+                            </a>
+                            <a class="ms-route" href="./training.html">
+                                <strong>
+                                    Training
+                                </strong>
+                                <span>
+                                    Strength and conditioning
+                                </span>
+                            </a>
+                            <a class="ms-route" href="./sessions.html">
+                                <strong>
+                                    Sessions
+                                </strong>
+                                <span>
+                                    Solo or with a group
+                                </span>
+                            </a>
+                            <a class="ms-route" href="./trainers.html">
+                                <strong>
+                                    Trainers
+                                </strong>
+                                <span>
+                                    Choosing a coach
+                                </span>
+                            </a>
+                            <a class="ms-route" href="./timetable.html">
+                                <strong>
+                                    Timetable
+                                </strong>
+                                <span>
+                                    Class times and booking
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="ms-section ">
+                <div class="container">
+                    <div class="row g-5 ">
+                        <div class="col-lg-5">
+                            <p class="ms-label">
                                 FAQs
                             </p>
-                            <h2 class="ms-section-title">
-                                Before your first visit.
+                            <h2>
+                                First visit?
                             </h2>
-                            <a class="ms-text-link" href="./faq.html">
+                            <a class="ms-link" href="./faq.html">
                                 View all FAQs
                             </a>
                         </div>
@@ -246,31 +284,17 @@
                     </div>
                 </div>
             </section>
-
-            <section class="ms-section ms-section-dark">
+            <section class="ms-section ms-band">
                 <div class="container">
-                    <div class="row align-items-center g-4">
-                        <div class="col-lg-8">
-                            <p class="ms-eyebrow">
-                                YOUR NEXT STEP
-                            </p>
-                            <h2 class="ms-section-title">
-                                Ready to ask about membership?
-                            </h2>
-                            <p class="ms-copy mt-3">
-                                Membership details and availability are confirmed directly with the gym.
-                            </p>
-                        </div>
-                        <div class="col-lg-4 text-lg-end">
-                            <a class="btn ms-button px-4 py-3" href="./contact.html">
-                                Contact FORZA
-                            </a>
-                        </div>
-                    </div>
+                    <h2>
+                        Thinking of joining?
+                    </h2>
+                    <a class="btn ms-button" href="./contact.html">
+                        Contact FORZA
+                    </a>
                 </div>
             </section>
         </main>
-
         <footer class="ms-footer pt-5">
             <div class="container">
                 <div class="row g-4 pb-4">
@@ -282,12 +306,12 @@
                             </span>
                         </a>
                         <p class="ms-footer-tagline mt-3">
-                            Strength, with intention.
+                            Independent strength training.
                         </p>
                     </div>
                     <div class="col-lg-8">
                         <p class="ms-footer-heading">
-                            EXPLORE FORZA
+                            Explore FORZA
                         </p>
                         <ul class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-2 list-unstyled ms-footer-links">
                             <li class="col">

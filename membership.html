@@ -3,14 +3,14 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Ask FORZA FITNESS about current membership options and terms.">
+        <meta name="description" content="Compare access, costs and cancellation terms before choosing a gym membership.">
         <meta name="theme-color" content="#080d19">
         <title>
             Membership | FORZA FITNESS
         </title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
         <link rel="icon" type="image/svg+xml" href="./favicon.svg">
         <link rel="stylesheet" href="./style.css">
@@ -24,7 +24,7 @@
             Skip to main content
         </a>
         <header class="ms-header">
-            <nav class="navbar navbar-expand-xxl ms-navbar" aria-label="Main navigation">
+            <nav class="navbar navbar-expand-xl ms-navbar" aria-label="Main navigation">
                 <div class="container">
                     <a class="navbar-brand ms-brand" href="./index.html">
                         FORZA
@@ -38,59 +38,66 @@
                     </button>
                     <div class="collapse navbar-collapse" id="ms-main-navigation">
                         <ul class="navbar-nav ms-nav-list ms-auto">
-                            <li class="nav-item">
+                            <li>
                                 <a class="nav-link ms-nav-link" href="./index.html">
                                     Home
                                 </a>
                             </li>
-                            <li class="nav-item">
+                            <li>
                                 <a class="nav-link ms-nav-link" href="./about.html">
                                     About
                                 </a>
                             </li>
-                            <li class="nav-item">
+                            <li>
                                 <a class="nav-link ms-nav-link" href="./facilities.html">
                                     Facilities
                                 </a>
                             </li>
-                            <li class="nav-item">
+                            <li>
                                 <a class="nav-link ms-nav-link" href="./training.html">
                                     Training
                                 </a>
                             </li>
-                            <li class="nav-item">
+                            <li>
                                 <a class="nav-link ms-nav-link" href="./sessions.html">
                                     Sessions
                                 </a>
                             </li>
-                            <li class="nav-item">
+                            <li>
                                 <a class="nav-link ms-nav-link" href="./timetable.html">
                                     Timetable
                                 </a>
                             </li>
-                            <li class="nav-item">
-                                <a class="nav-link ms-nav-link" href="./membership.html" aria-current="page">
+                            <li class="nav-item dropdown">
+                                <button class="nav-link dropdown-toggle ms-more" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    More
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-dark">
+                                    <li>
+                                        <a class="dropdown-item" href="./trainers.html">
+                                            Trainers
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="./gallery.html">
+                                            Gallery
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="./faq.html">
+                                            FAQs
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="./contact.html">
+                                            Contact
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a class="btn ms-button" href="./membership.html" aria-current="page">
                                     Membership
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link ms-nav-link" href="./trainers.html">
-                                    Trainers
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link ms-nav-link" href="./gallery.html">
-                                    Gallery
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link ms-nav-link" href="./faq.html">
-                                    FAQs
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link ms-nav-link" href="./contact.html">
-                                    Contact
                                 </a>
                             </li>
                         </ul>
@@ -98,97 +105,63 @@
                 </div>
             </nav>
         </header>
-        <main class="ms-page-main" id="ms-main" tabindex="-1">
-            <section class="ms-page-hero">
+        <main class="ms-membership" id="ms-main" tabindex="-1">
+            <section class="ms-section ">
                 <div class="container">
-                    <p class="ms-eyebrow">
-                        MEMBERSHIP
-                    </p>
-                    <h1 class="ms-page-title">
-                        Find an option
-                        <span>
-                            that fits your routine.
-                        </span>
-                    </h1>
-                    <p class="ms-page-intro">
-                        Contact the gym for current membership options, prices, access details, and terms.
-                    </p>
-                </div>
-            </section>
-            <section class="ms-section pt-0">
-                <div class="container">
-                    <div class="row g-4">
-                        <div class="col-md-4">
-                            <article class="ms-info-card">
-                                <p class="ms-card-number">
-                                    ACCESS
-                                </p>
-                                <h2>
-                                    Gym membership
-                                </h2>
-                                <p>
-                                    Ask what gym access includes, when you can visit, and which terms apply.
-                                </p>
-                                <a class="ms-text-link" href="./contact.html">
-                                    Ask about gym access
-                                </a>
-                            </article>
-                        </div>
-                        <div class="col-md-4">
-                            <article class="ms-info-card">
-                                <p class="ms-card-number">
-                                    COACHING
-                                </p>
-                                <h2>
-                                    Guided training
-                                </h2>
-                                <p>
-                                    Ask whether individual coaching or training support is currently available.
-                                </p>
-                                <a class="ms-text-link" href="./trainers.html">
-                                    Learn about coaching
-                                </a>
-                            </article>
-                        </div>
-                        <div class="col-md-4">
-                            <article class="ms-info-card">
-                                <p class="ms-card-number">
-                                    GROUPS
-                                </p>
-                                <h2>
-                                    Session access
-                                </h2>
-                                <p>
-                                    Confirm which sessions are offered and whether they are part of membership.
-                                </p>
-                                <a class="ms-text-link" href="./sessions.html">
-                                    Explore sessions
-                                </a>
-                            </article>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <section class="ms-section ms-section-dark">
-                <div class="container">
-                    <div class="row align-items-center g-4">
-                        <div class="col-lg-8">
-                            <p class="ms-eyebrow">
-                                CURRENT DETAILS
+                    <div class="row g-5 ">
+                        <div class="col-lg-5">
+                            <p class="ms-label">
+                                Membership
                             </p>
-                            <h2 class="ms-section-title">
-                                Get the right information before you join.
-                            </h2>
-                            <p class="ms-copy mt-3">
-                                Membership terms and availability should be confirmed directly. FORZA does not list unverified prices or benefits here.
+                            <h1>
+                                Before you join.
+                            </h1>
+                            <p class="ms-intro">
+                                Contact the gym for current membership options and prices. Take your usual week with you when you compare them.
                             </p>
-                        </div>
-                        <div class="col-lg-4 text-lg-end">
-                            <a class="btn ms-button px-4 py-3" href="./contact.html">
-                                Enquire about membership
+                            <a class="btn ms-button" href="./contact.html">
+                                Membership enquiry
                             </a>
                         </div>
+                        <div class="col-lg-7">
+                            <div class="ms-lines">
+                                <article>
+                                    <h2>
+                                        When can I train?
+                                    </h2>
+                                    <p>
+                                        Check access for the days and hours you’ll actually use. If you work shifts, ask about weekends and changes to your routine.
+                                    </p>
+                                </article>
+                                <article>
+                                    <h2>
+                                        What does it cost in total?
+                                    </h2>
+                                    <p>
+                                        Ask for the joining fee and recurring cost together. Check whether classes and one-to-one coaching are charged separately.
+                                    </p>
+                                </article>
+                                <article>
+                                    <h2>
+                                        What if my plans change?
+                                    </h2>
+                                    <p>
+                                        Find out how much notice you need to give, what happens at renewal and whether you can pause while you’re away.
+                                    </p>
+                                </article>
+                            </div>
+                        </div>
                     </div>
+                </div>
+            </section>
+            <section class="ms-section ms-band">
+                <div class="container">
+                    <h2>
+                        Which sessions suit you?
+                    </h2>
+                    <a class="btn ms-button" href="./sessions.html">
+                        Compare sessions
+                    </a>
                 </div>
             </section>
         </main>
@@ -203,12 +176,12 @@
                             </span>
                         </a>
                         <p class="ms-footer-tagline mt-3">
-                            Strength, with intention.
+                            Independent strength training.
                         </p>
                     </div>
                     <div class="col-lg-8">
                         <p class="ms-footer-heading">
-                            EXPLORE FORZA
+                            Explore FORZA
                         </p>
                         <ul class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-2 list-unstyled ms-footer-links">
                             <li class="col">

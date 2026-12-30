@@ -7,6 +7,20 @@ yearElements.forEach(function (yearElement) {
 const menuButton = document.querySelector(".ms-menu-toggle");
 const menu = document.querySelector("#ms-main-navigation");
 const navbar = document.querySelector(".ms-navbar");
+const photos = document.querySelector("#ms-photos");
+
+if (photos) {
+    photos.addEventListener("slid.bs.carousel", function (event) {
+        document.querySelector(".ms-count").textContent = "0" + (event.to + 1) + " / 03";
+    });
+}
+
+menu.addEventListener("hide.bs.collapse", function () {
+    const more = menu.querySelector(".ms-more.show");
+    if (more) {
+        bootstrap.Dropdown.getInstance(more).hide();
+    }
+});
 
 function closeMenu() {
     if (menu.classList.contains("collapsing")) {
@@ -45,13 +59,20 @@ if (enquiryForm) {
     const formStatus = document.querySelector("#ms-form-status");
     const preparedBox = document.querySelector("#ms-prepared-box");
     const preparedMessage = document.querySelector("#ms-prepared-message");
-    const prepareButton = document.querySelector("#ms-prepare-enquiry");
     const copyButton = document.querySelector("#ms-copy-enquiry");
 
     enquiryMessage.value = "";
     preparedMessage.value = "";
 
-    prepareButton.addEventListener("click", function () {
+    enquiryForm.addEventListener("input", function () {
+        preparedBox.hidden = true;
+        formStatus.hidden = true;
+        enquiryName.setCustomValidity("");
+        enquiryMessage.setCustomValidity("");
+    });
+
+    enquiryForm.addEventListener("submit", function (event) {
+        event.preventDefault();
         enquiryForm.classList.add("was-validated");
 
         enquiryName.setCustomValidity(
@@ -76,7 +97,7 @@ if (enquiryForm) {
 
         preparedBox.hidden = false;
         formStatus.textContent =
-            "Your enquiry is ready. This static website does not send messages. Copy the text and use the gym's published contact method.";
+            "Your draft is ready. Copy it or show it to the gym in person. Nothing has been sent.";
         formStatus.hidden = false;
     });
 
